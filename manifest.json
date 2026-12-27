@@ -1,6 +1,6 @@
 {
-  "version": "0.1.10",
-  "package_url": "https://muse.ai/files/1402468536284672/2292815904632265/ozwgbtarsltocskudd1t88do/qinghe-online-deploy-0.1.10.tar.gz",
-  "sha256": "f52622a9cc82601c44e01afce56aec50fb958a98137010393ffce6ac0bc48412",
-  "notes": "街景立面boot负担削减93%，远处进城后渐进补齐；加载看门狗与验证门"
+  "version": "0.1.11",
+  "package_url": "https://muse.ai/files/1402468536284672/1708782180365111/p2kjtijg7we2i15goytxyr0b/qinghe-online-deploy-0.1.11.tar.gz",
+  "sha256": "7cbac276cbe90f8f2269afd88886fc810d952ab9bb9b75d4a34417abc69263df",
+  "notes": "方向重构样板段：三羊街主干道精细+街区简化，底层恢复柳州原版逻辑"
 }
