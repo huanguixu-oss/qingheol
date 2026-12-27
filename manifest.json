@@ -1,6 +1,6 @@
 {
-  "version": "0.1.11",
-  "package_url": "https://muse.ai/files/1402468536284672/1708782180365111/p2kjtijg7we2i15goytxyr0b/qinghe-online-deploy-0.1.11.tar.gz",
-  "sha256": "7cbac276cbe90f8f2269afd88886fc810d952ab9bb9b75d4a34417abc69263df",
-  "notes": "方向重构样板段：三羊街主干道精细+街区简化，底层恢复柳州原版逻辑"
+  "version": "0.1.12",
+  "package_url": "https://muse.ai/files/1402468536284672/1727983915583848/6oyf7m8inkasefyd0p0pw4a7/qinghe-online-deploy-0.1.12.tar.gz",
+  "sha256": "45041ea5b2296ca434c5a112adc22a096290aaf471d446f89a536ec2ab8541fd",
+  "notes": "残留清零、蓝紫遮罩修复、三马子加入、冀E车牌、版本显示简化"
 }
