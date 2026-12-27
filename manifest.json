@@ -1,0 +1,6 @@
+{
+  "version": "0.1.7",
+  "package_url": "https://muse.ai/files/1402468536284672/1647484807395517/uxv9xf8z83jz86lzp3ndp1ry/qinghe-online-deploy-0.1.7.tar.gz",
+  "sha256": "e6fde6ca8d9db482ffdc3986d117ac3d95fbda5303d1da4b554491beee628dfa",
+  "notes": "加载性能优化：分帧装配、geometry预压缩强缓存；安装脚本强制重建容器并校验版本"
+}
