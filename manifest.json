@@ -1,6 +1,6 @@
 {
-  "version": "0.1.14",
-  "package_url": "https://muse.ai/files/1402468536284672/1927510498493506/dj5mkce1y3ww5gdengt8ylkp/qinghe-online-deploy-0.1.14.tar.gz",
-  "sha256": "6eb7d1ffa430464378c40390fac58481eaca5c269a80dce964edefa4a3d209c8",
-  "notes": "街景参考落地：信誉楼实景重做、店招满铺、蓝白路灯杆架空线红三轮、武松公园大门精致化"
+  "version": "0.1.15",
+  "package_url": "https://muse.ai/files/1402468536284672/1568876685297312/epbtgrs40r3ow8xv5hbms0wu/qinghe-online-deploy-0.1.15.tar.gz",
+  "sha256": "0c0a287abab50871e39709770c6b36f979a4ca9a1ce510a31897a0917b6d6602",
+  "notes": "三处街景地标：羊绒市场地球仪广场、站前三羊开泰、家乐园商圈"
 }
