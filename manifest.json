@@ -1,6 +1,6 @@
 {
-  "version": "0.1.9",
-  "package_url": "https://muse.ai/files/1402468536284672/40805692222408485/ptqa5jyz41wcjsht8u6pmtc0/qinghe-online-deploy-0.1.9.tar.gz",
-  "sha256": "52841fe215763836a726c9ded8232950971da4339651da47be758b71b2b7fd02",
-  "notes": "紧急修复0.1.8加载失败：模块计数变量作用域问题，新增启动符号验证"
+  "version": "0.1.10",
+  "package_url": "https://muse.ai/files/1402468536284672/2292815904632265/ozwgbtarsltocskudd1t88do/qinghe-online-deploy-0.1.10.tar.gz",
+  "sha256": "f52622a9cc82601c44e01afce56aec50fb958a98137010393ffce6ac0bc48412",
+  "notes": "街景立面boot负担削减93%，远处进城后渐进补齐；加载看门狗与验证门"
 }
