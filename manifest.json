@@ -1,6 +1,6 @@
 {
-  "version": "0.1.19",
-  "package_url": "https://muse.ai/files/1402468536284672/1176081028654893/gzl638u8dy9j8l90rke2jumi/qinghe-online-deploy-0.1.19.tar.gz",
-  "sha256": "52b956cc9ebea04187dd39976e814082f552c4786292dbc1c42362ddb6930c46",
-  "notes": "清河中学志臻中学甘陵市场儒林市场地标"
+  "version": "0.1.20",
+  "package_url": "https://muse.ai/files/1402468536284672/4002746269882671/v5a4014ofwo2d499v2bz17fh/qinghe-online-deploy-0.1.20.tar.gz",
+  "sha256": "f652ab64d8441fe8efc8627e8de12a7df10e779a24535e388b70c99ba7530481",
+  "notes": "紧急修复 geometry.json 404 打包漏文件"
 }
