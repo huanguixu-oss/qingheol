@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
-  "package_url": "https://muse.ai/files/1402468536284672/1462081612580773/atgl1a4bil7y4946gtizh556/qinghe-online-deploy-0.1.8.tar.gz",
-  "sha256": "38aba6c343b7762e3367bf2ead0f7ad9ca243af8612834f3f9140c3e4869d629",
-  "notes": "加载卡死修复：模块并行下载带计数进度，装配分帧，远处地标进城后空闲补齐"
+  "version": "0.1.9",
+  "package_url": "https://muse.ai/files/1402468536284672/40805692222408485/ptqa5jyz41wcjsht8u6pmtc0/qinghe-online-deploy-0.1.9.tar.gz",
+  "sha256": "52841fe215763836a726c9ded8232950971da4339651da47be758b71b2b7fd02",
+  "notes": "紧急修复0.1.8加载失败：模块计数变量作用域问题，新增启动符号验证"
 }
