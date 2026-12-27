@@ -1,6 +1,6 @@
 {
-  "version": "0.1.12",
-  "package_url": "https://muse.ai/files/1402468536284672/1727983915583848/6oyf7m8inkasefyd0p0pw4a7/qinghe-online-deploy-0.1.12.tar.gz",
-  "sha256": "45041ea5b2296ca434c5a112adc22a096290aaf471d446f89a536ec2ab8541fd",
-  "notes": "残留清零、蓝紫遮罩修复、三马子加入、冀E车牌、版本显示简化"
+  "version": "0.1.13",
+  "package_url": "https://muse.ai/files/1402468536284672/4510369179293673/nagn5wtcqu9g2lcmdla7yzbq/qinghe-online-deploy-0.1.13.tar.gz",
+  "sha256": "0402d409c3b8e74bdd8507d6a87a596ef19d57e6e1d05cb9232da2f2a6460488",
+  "notes": "地标精致化第一轮：店招放大、羊绒小镇主街绿化旗阵、各地标细节、旧桂B牌迁移冀E"
 }
