@@ -1,6 +1,6 @@
 {
-  "version": "0.1.17",
-  "package_url": "https://muse.ai/files/1402468536284672/1049644141529057/d2fvunt3kiqsf42skiqsyxqi/qinghe-online-deploy-0.1.17.tar.gz",
-  "sha256": "066cc1687024dbc1e3e5ac455d1ce40052f609571d4f17034adc9e87147f64fb",
-  "notes": "百度街景巡城第一批：十处地标落地"
+  "version": "0.1.18",
+  "package_url": "https://muse.ai/files/1402468536284672/980762878301861/8y139fnr0sns0qwfz0990wz3/qinghe-online-deploy-0.1.18.tar.gz",
+  "sha256": "55f11f0d16b745914eac54df1a2a490eea11fb0b159fc10ad0a59a242e6bbcd8",
+  "notes": "医院学校地标：四家医院六所学校"
 }
